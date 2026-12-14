@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+._*
+
+# Local test disk images & logs
+*.img
+*.iso
+*.log
+
+# Editors / local tooling
+*.swp
+*.swo
+*~
+.claude/settings.local.json
+.env
+.env.local
